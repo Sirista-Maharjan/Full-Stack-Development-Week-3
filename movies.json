@@ -1,0 +1,22 @@
+{
+  "movies": [
+    {
+      "id": "2",
+      "title": "Pulp Fiction",
+      "genre": "Crime",
+      "year": 1994
+    },
+    {
+      "id": "3",
+      "title": "Dunes",
+      "year": 2022,
+      "genre": "Sci-Fi"
+    },
+    {
+      "id": "4c5e",
+      "title": "Harry Potter",
+      "genre": "Fantasy",
+      "year": 2009
+    }
+  ]
+}
